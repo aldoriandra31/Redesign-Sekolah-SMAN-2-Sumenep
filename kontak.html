@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak — SMAN 2 Sumenep</title>
+  <meta name="description" content="Hubungi SMA Negeri 2 Sumenep: alamat, telepon, email, lokasi di peta, dan formulir pesan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/img/logo.png">
+</head>
+<body>
+<a class="skip-link" href="#utama">Langsung ke konten</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="Logo SMAN 2 Sumenep">
+      <span class="brand-name">
+        <span class="top">SMAN 2 Sumenep</span>
+        <span class="sub">Sekolah Menengah Atas Negeri</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Buka menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main-nav" aria-label="Menu utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold header-cta" href="https://ppdb.sman2sumenep.sch.id" target="_blank" rel="noopener">PPDB Online</a>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Hubungi kami</span>
+    <h1>Kontak SMAN 2 Sumenep</h1>
+    <p>Ada pertanyaan seputar PPDB, akademik, atau layanan sekolah? Hubungi kami melalui saluran di bawah atau kunjungi langsung pada jam kerja.</p>
+  </div>
+</div>
+
+<main id="utama">
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <ul class="contact-list">
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+              <div><b>Alamat</b>Jl. KH. Wahid Hasyim III/11, Kolor, Kec. Kota Sumenep, Kab. Sumenep, Jawa Timur 69417</div>
+            </li>
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span>
+              <div><b>Telepon</b>(0328) 661196</div>
+            </li>
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+              <div><b>Email</b>info@sman2sumenep.sch.id</div>
+            </li>
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+              <div><b>Jam layanan</b>Senin–Jumat, 07.00–15.00 WIB</div>
+            </li>
+          </ul>
+
+          <h3 style="font-family:var(--font-display);font-size:20px;margin:26px 0 4px">Kirim pesan</h3>
+          <p class="form-note">Pesan akan dikirim melalui aplikasi email Anda ke alamat resmi sekolah.</p>
+          <form class="form-grid" id="contact-form">
+            <div>
+              <label for="f-nama">Nama</label>
+              <input id="f-nama" name="nama" type="text" required placeholder="Nama lengkap">
+            </div>
+            <div>
+              <label for="f-subjek">Subjek</label>
+              <input id="f-subjek" name="subjek" type="text" required placeholder="Contoh: Pertanyaan PPDB">
+            </div>
+            <div>
+              <label for="f-pesan">Pesan</label>
+              <textarea id="f-pesan" name="pesan" rows="5" required placeholder="Tulis pesan Anda"></textarea>
+            </div>
+            <div>
+              <button class="btn btn-gold" type="submit">Kirim pesan</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="reveal">
+          <div class="map-frame">
+            <iframe title="Lokasi SMAN 2 Sumenep di Google Maps" loading="lazy"
+              src="https://www.google.com/maps?q=SMAN+2+Sumenep,+Jl.+KH.+Wahid+Hasyim+III/11,+Kolor,+Sumenep&output=embed"></iframe>
+          </div>
+          <p class="form-note" style="margin-top:12px">Lokasi sekolah di Kelurahan Kolor, sekitar pusat kota Sumenep.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="grid">
+      <div>
+        <div class="footer-brand"><img src="assets/img/logo.png" alt="Logo SMAN 2 Sumenep"> SMAN 2 Sumenep</div>
+        <p>Jl. KH. Wahid Hasyim III/11, Kolor, Kec. Kota Sumenep,<br>Kab. Sumenep, Jawa Timur 69417</p>
+        <p style="margin-top:10px">Telp. (0328) 661196<br>info@sman2sumenep.sch.id</p>
+      </div>
+      <div>
+        <h4>Tautan</h4>
+        <ul>
+          <li><a href="profil.html">Profil sekolah</a></li>
+          <li><a href="berita.html">Berita &amp; informasi</a></li>
+          <li><a href="galeri.html">Galeri kegiatan</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Layanan</h4>
+        <ul>
+          <li><a href="https://ppdb.sman2sumenep.sch.id" target="_blank" rel="noopener">PPDB Online</a></li>
+          <li><a href="https://elearning.sman2sumenep.sch.id" target="_blank" rel="noopener">E-Learning</a></li>
+          <li><a href="https://mail.sman2sumenep.sch.id" target="_blank" rel="noopener">Webmail</a></li>
+          <li><a href="https://absensi.sman2sumenep.sch.id" target="_blank" rel="noopener">Absensi Online</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> SMA Negeri 2 Sumenep. Seluruh hak cipta.</span>
+      <span>NPSN 20529955 · Terakreditasi A</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Form kontak tanpa backend: buka aplikasi email pengguna (mailto)
+  document.getElementById("contact-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var nama = document.getElementById("f-nama").value.trim();
+    var subjek = document.getElementById("f-subjek").value.trim();
+    var pesan = document.getElementById("f-pesan").value.trim();
+    var body = "Nama: " + nama + "\n\n" + pesan;
+    location.href = "mailto:info@sman2sumenep.sch.id?subject=" +
+      encodeURIComponent("[Website] " + subjek) + "&body=" + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>
