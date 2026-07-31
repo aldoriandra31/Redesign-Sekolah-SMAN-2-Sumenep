@@ -12,11 +12,11 @@ Prototipe redesign website **SMAN 2 Sumenep** untuk keperluan penelitian skripsi
 
 | Beranda | Berita | Galeri |
 |---|---|---|
-| ![Beranda](./captures/Beranda1.png) | ![Berita](./captures/Berita1.png) | ![Galeri](./captures/Galeri1.png) |
+| ![Beranda](./captures/Beranda1.webp) | ![Berita](./captures/Berita1.webp) | ![Galeri](./captures/Galeri1.webp) |
 
 | Profil | Kontak |
 |---|---|
-| ![Profil](./captures/Profil1.png) | ![Kontak](./captures/Kontak1.png) |
+| ![Profil](./captures/Profil1.webp) | ![Kontak](./captures/Kontak1.webp) |
 
 ---
 
